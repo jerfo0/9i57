@@ -1,16 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>记忆里的小碎片</title><link>/</link><description>我的记忆里装的都是美好...</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>${static_prefix}logo.png</url><title>记忆里的小碎片</title><link>/</link></image><language>zh-CN</language><lastBuildDate>Sun, 22 Nov 2026 11:46:57 +0800</lastBuildDate><pubDate>Sun, 22 Nov 2026 11:46:57 +0800</pubDate><item><title>好天气坏天气，和人群里的自己</title><link>/archives/hao-tian-qi-huai-tian-qi-he-ren-qun-li-de-zi-ji/</link><description>&lt;p&gt;人的心情确实跟天气是有关系的。阴雨绵绵、乌云密布的日子，心情远远不如晴朗有阳光的日子。今天天气真好，这本身就是好心情的一种体验；而坏天气的时候，往往就是沉默不语。&lt;/p&gt;
-&lt;p&gt;所以环境对人的心理、甚至健康的影响还是特别大的。妈妈自从回到农村后，她自己感觉的状态和身体的反应，都比在城市里要好很多。所以选择一个对的环境，也算是对健康的一种投资吧。当然，有的地方虽然环境好，但新鲜感和一些生活的刺激是会少一些的。&lt;/p&gt;
-&lt;h2&gt;昨天的万圣节&lt;/h2&gt;
-&lt;p&gt;好像是昨天是万圣节吧。昨天跟朋友约了火锅，吃完火锅回来的时候，市区堵得很，街上很多 COS 装扮的人，感觉就是万圣节——年轻人集中出去进行这类活动。很多装扮的还是特别有意思的，但堵起来也挺烦。&lt;/p&gt;
-&lt;p&gt;现在看到他们，就会看到当年青春的自己。我们也曾热爱热闹，也爱各种扎堆，热爱一群人的狂欢，热爱社交。而现在已经开始反向而行了，不太喜欢太多人的场景了。人与人之间的关系也渐渐疏离，也没那么热血了。&lt;/p&gt;
-&lt;h2&gt;青春是被托举着的&lt;/h2&gt;
-&lt;p&gt;青春可能确实是有成年人的托举吧，所以能敢梦敢追、敢爱敢恨。但随着生活的打击越来越多，人就会越来越谨慎，越来越喜欢独处。&lt;/p&gt;
-&lt;p&gt;你一遍一遍地往上蹬的时候，不断地撞头，很自然地就不那么努力地往上蹬了。就像正向反馈和反向反馈一样——做每一件事情得到的反馈不一样，人对于这件事是积极还是消极，会越来越深。有一些对某个目标比较偏执的人，会走向成功，也可能走向深渊，但大部分人是归于常规、循规蹈矩了。&lt;/p&gt;
-&lt;p&gt;可能这就是成长吧。&lt;/p&gt;
-&lt;p&gt;我在想，昨天其实天气也不很好，但在那段长长的、被堵住的那条街上，我看到的是热烈开心的氛围。&lt;/p&gt;
-&lt;p&gt;所以，人少的时候，人会比较注重环境；人多的时候，人会比较注重人群。人群可能给你带来烦恼，也可能给你带来欢乐。&lt;/p&gt;
-</description><author>jerfo0@vip.qq.com (jerfo0)</author><guid isPermaLink="true">/archives/hao-tian-qi-huai-tian-qi-he-ren-qun-li-de-zi-ji/</guid><pubDate>Sun, 01 Nov 2026 15:20:00 +0800</pubDate></item><item><title>FDE 比程序开发难多了</title><link>/archives/fde-bi-cheng-xu-kai-fa-nan-duo-le/</link><description>&lt;p&gt;FDE 比程序开发难多了。&lt;/p&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>记忆里的小碎片</title><link>/</link><description>我的记忆里装的都是美好...</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>${static_prefix}logo.png</url><title>记忆里的小碎片</title><link>/</link></image><language>zh-CN</language><lastBuildDate>Mon, 07 Dec 2026 13:33:24 +0800</lastBuildDate><pubDate>Mon, 07 Dec 2026 13:33:24 +0800</pubDate><item><title>FDE 比程序开发难多了</title><link>/archives/fde-bi-cheng-xu-kai-fa-nan-duo-le/</link><description>&lt;p&gt;FDE 比程序开发难多了。&lt;/p&gt;
 &lt;p&gt;最近我把自己的几个小程序都加了 AI 功能。小程序里那种"要有确定结果"的功能，我用 AI coding 很快就能做出来，效果也基本就是自己想要的样子。但一涉及到 AI 的功能，结果往往并不如人意。&lt;/p&gt;
 &lt;p&gt;这不是大模型的原因——我用的也是很多大 Agent 底座同样的模型。真正的差距在于驾驭大模型的能力。甚至有时候我把它写出来了，都不知道 AI 的结果是依据一个什么样的步骤出来的：我只是给了它要用哪些数据、要输出哪些内容。实际上 AI 就是这么运作的，但在这个过程里不好好拆分、不一个一个工程化，最后得到的可能就不是你想要的，或者说结果就不如意。&lt;/p&gt;
 &lt;h2&gt;报告和建议可以模糊，企业场景不行&lt;/h2&gt;
@@ -137,4 +126,17 @@
 &lt;p&gt;我是希望年前能把这个项目完工的，但这个也不一定的，尽力去做吧。今年的时间还很长，这会是一个好的起步吧。&lt;/p&gt;
 &lt;p&gt;我还蛮喜欢这类工作的。当然一整天都是专注某一类事情，人也会觉得有点累，所以偶尔要分配一些时间进行一下生活化，做一些其他的事情。比如现在写写日记，锻炼一些，玩玩游戏，看看视频等等。因为这几天脑子想的东西比较多，大部分还是工作上的，其实导致自己睡眠也并不太好。&lt;/p&gt;
 &lt;p&gt;人就是得劳逸结合，没必要为了工作过于拼命了。好好的享受生活，享受身边的风景也是很重要的嘛。&lt;/p&gt;
-</description><author>jerfo0@vip.qq.com (jerfo0)</author><guid isPermaLink="true">/archives/zhu-chang-ban-gong-sui-sui-nian/</guid><pubDate>Sun, 22 Nov 2026 19:45:00 +0800</pubDate></item></channel></rss>
+</description><author>jerfo0@vip.qq.com (jerfo0)</author><guid isPermaLink="true">/archives/zhu-chang-ban-gong-sui-sui-nian/</guid><pubDate>Sun, 22 Nov 2026 19:45:00 +0800</pubDate></item><item><title>永新的最后一晚</title><link>/archives/yongxin-de-zui-hou-yi-wan/</link><description>&lt;p&gt;这是在永新的最后一晚了，来这边做这个ERP项目已经17天了，完全抽离出了之前的生活习惯，全身心的投入到这个项目中，中间没有进行任何休息，原本以为只是来1-2周沟通完需求就回家办公的，开始也以为这个项目要做1-2个月左右的。&lt;/p&gt;
+&lt;p&gt;但是工厂有一个需求比较着急，想着我就在这里做好了再回去，做着做着就把所有的都做完了。还是感觉有点累的，主要是脑袋里要思考考虑的东西太多了，我睡眠一直都挺好的，有的时候想一些实现的方法，也会导致自己睡眠不好，但总算是上线了，这进度我自己还是非常满意的。&lt;/p&gt;
+&lt;p&gt;工厂的数字化系统跟平常企业的完全不同，他们会更加的实际一些，就是要解决某个问题，但沟通方式也有点不同，员工反馈的一些问题，很模糊，可能这个跟他们本身就是跟电脑打交道比较少的缘故，你面对面看比较容易理解，但是通过沟通和截图你完全不知道他们想要表达的是什么，因为有一把手全程跟着，推动还是非常的轻松的。&lt;/p&gt;
+&lt;p&gt;现在虽然做好了，但活肯定还是没有结束的，系统也不是完美的。&lt;/p&gt;
+&lt;p&gt;工厂人员对于数据这块的需求非常个性化，很多种情况都有可能出现，数据流很难有一个完整标准流式的运转，需要预防和满足各种各样的情况，在加上这是在原有系统基础上改建的，所有内部数据地基也存在一些问题，最大的就是有些数据是要唯一性的，但经常做不到唯一性，用来做主键的字段，经常会被员工改来改入，被灵活的运用，这种改数据，可能当下没问题，但是对于后续的的数据会造成混乱，会算的很不准备，会没办法对溯源。这是这次工厂项目遇到的比较大的问题。&lt;/p&gt;
+&lt;p&gt;开发新的项目外，很大一部分是在修修补补这些漏洞造成的问题。因为每个人人的习惯不同，有些产品品类用A做了主键，有些品类用了B做了主键。&lt;/p&gt;
+&lt;p&gt;我想后面的维保过程中，可能还会有很多修修补补的问题吧。&lt;/p&gt;
+&lt;p&gt;简道云对于这些数据的更改，最重要的手段就是用智能助手做同步，可是这类问题多了，你要用的智能助手会相当的多，逻辑链条会很多很多，做到最后，可能智能助手之间还可能互相干扰到。但是也是因为之前有用过这个系统几个月了，也给我省了不少时间的，一方面是理解这个系统理解的更快，还有就是员工使用习惯上也适配了，所以我改造的时候也是尽量的没有改变员工的使用入口和界面习惯。&lt;/p&gt;
+&lt;p&gt;有利也有弊吧，不能系统能这么快完工，还是因为之前有一部分基础运作有关系的，也累计了一些数据。&lt;/p&gt;
+&lt;p&gt;我也希望是慢慢的完善它吧，让大家使用它慢慢的没有什么问题了，慢慢的适应了，不要有多余的错误。有些操作的错误，去更改，去找问题还是比较难得，而现在呢？终于算完成了。我希望这几天系统问题少一些吧，我要休息一下。&lt;/p&gt;
+&lt;p&gt;我需要好好的睡一个觉。&lt;/p&gt;
+&lt;p&gt;除了项目上的，这次人上也有一些不同的感受吧，算是在工厂老板的圈子里旁观了一圈吧，因为老板和老板娘出去聚餐都会把我带上，参加了这个的酒局有几次了，当然我不喝酒不抽烟，也显的格格不入，不过看看另一种生活方式，另一种圈子是非常不错的。&lt;/p&gt;
+&lt;p&gt;后面有机会也说说这方面的感受吧。他们都是赚大钱的人，但钱对于人生到底应该占据什么样的地位呢，可能是需要更多思考的问题。&lt;/p&gt;
+</description><author>jerfo0@vip.qq.com (jerfo0)</author><guid isPermaLink="true">/archives/yongxin-de-zui-hou-yi-wan/</guid><pubDate>Mon, 07 Dec 2026 21:31:00 +0800</pubDate></item></channel></rss>
