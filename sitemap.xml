@@ -14,6 +14,13 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
 
     <url>
+        <loc>/archives/hui-lao-jia-guo-dong-sui-sui-nian/</loc>
+        <lastmod>2026-12-12</lastmod>
+        <changefreq>always</changefreq>
+        <priority>0.5</priority>
+    </url>
+
+    <url>
         <loc>/archives/hui-lao-jia-ban-gong-de-di-yi-tian/</loc>
         <lastmod>2026-12-09</lastmod>
         <changefreq>always</changefreq>
