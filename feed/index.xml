@@ -1,13 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>记忆里的小碎片</title><link>/</link><description>我的记忆里装的都是美好...</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>${static_prefix}logo.png</url><title>记忆里的小碎片</title><link>/</link></image><language>zh-CN</language><lastBuildDate>Mon, 21 Dec 2026 12:10:39 +0800</lastBuildDate><pubDate>Mon, 21 Dec 2026 12:10:39 +0800</pubDate><item><title>赶项目、凌晨活跃的大脑和防诈骗电话</title><link>/archives/gan-xiangmu-lingchen-danao-fangzha-dianhua/</link><description>&lt;p&gt;最近接了一个项目，在赶项目的事情，就发现自己的健康生活习惯养成开始有点断了，这个也是正常的，所以上班跟生活是两回事了。你原本很舒服的生活习惯也要做一点让步。&lt;/p&gt;
-&lt;p&gt;这也是正常的，在赶项目的时候尽量不要丢失一些生活习惯吧，特别是健康的生活习惯，尽量兼顾到。做完项目还是要回归生活的，所以这一点自己还是要认真的调节好。&lt;/p&gt;
-&lt;p&gt;因为有事情做，所以有的时候晚上睡觉的时候思路也涌现出来，会有很多想法，很多想象，还好的是，这种不算严重，我会要求自己努力不想，好好睡觉。大脑似乎也是很奇特，凌晨的时候就是特别活跃，也许我们的祖先也有一段时间是夜间去捕食的吧，可能基因上还留存着比较严重的这种现象。&lt;/p&gt;
-&lt;p&gt;另外有一件事我感觉到特别奇怪，一直以来我会偶尔接到02896110的电话，这两天也一直给我打电话，这是预防诈骗的电话，可是我没有任何其他人来给我电话，现在不买东西了，快递的电话都少，销售的电话也少，我也没有进行刷单之类的操作。为什么公安局一直检测到我可能是被诈骗的对象呢！&lt;/p&gt;
-&lt;p&gt;别人的用意是好的，但我不理解没有类似情况也来打电话，或许他们的监测系统有BUG吧。都是机器人的，好像之前有人工，但现在接到的都是机器人打过来的。&lt;/p&gt;
-&lt;p&gt;我网龄还是很长的，其实也了解各种网络骗子，被诈骗很少。但其实有一些是因为同情别个借了一些人钱，后来对方就消失了，但我借出去的金额都会控制不那么多，我本身也不是有钱人嘛，所以我觉得我被骗的概率还是比较低的。&lt;/p&gt;
-&lt;p&gt;关键是完全没有诈骗的现象，所以我倒是有点烦这种防诈骗电话，不过说真话，那些真正被骗的人，开始也是很烦这种防诈骗电话的，认为别人在妨碍他赚大钱呢。&lt;/p&gt;
-&lt;p&gt;我猜或许跟我现在是自由工作者也有关系，不知道是不是。&lt;/p&gt;
-</description><author>jerfo0@vip.qq.com (jerfo0)</author><guid isPermaLink="true">/archives/gan-xiangmu-lingchen-danao-fangzha-dianhua/</guid><pubDate>Thu, 19 Nov 2026 12:12:00 +0800</pubDate></item><item><title>驻厂办公碎碎念</title><link>/archives/zhu-chang-ban-gong-sui-sui-nian/</link><description>&lt;p&gt;20号过来的，已经驻厂办公了2-3天了，一切都非常的顺利，需求也基本摸清楚了，还有一些细节在进一步确认中，同时也在写需求确认文档。&lt;/p&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>记忆里的小碎片</title><link>/</link><description>我的记忆里装的都是美好...</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>${static_prefix}logo.png</url><title>记忆里的小碎片</title><link>/</link></image><language>zh-CN</language><lastBuildDate>Wed, 23 Dec 2026 13:07:33 +0800</lastBuildDate><pubDate>Wed, 23 Dec 2026 13:07:33 +0800</pubDate><item><title>驻厂办公碎碎念</title><link>/archives/zhu-chang-ban-gong-sui-sui-nian/</link><description>&lt;p&gt;20号过来的，已经驻厂办公了2-3天了，一切都非常的顺利，需求也基本摸清楚了，还有一些细节在进一步确认中，同时也在写需求确认文档。&lt;/p&gt;
 &lt;p&gt;确认完成之后，可以继续在这边办公，也可以回家办公。我感觉的话实施起来应该会很顺利。我发现目前工厂的纸质化文件还是相当大的，大部分的流转还是依赖的单据，当然坐班的现在开始使用系统，但是生产过程还是很多是依赖纸质。&lt;/p&gt;
 &lt;p&gt;目前的这个改版会推动这个工厂进行在线化的汇报日报，这样一方面会解放统计这些日报的人员，整体来说也是对于工厂的使用人员有大的便利的。当然也会有一些师傅体现了排斥的心理，有些是接受的。&lt;/p&gt;
 &lt;p&gt;我是希望年前能把这个项目完工的，但这个也不一定的，尽力去做吧。今年的时间还很长，这会是一个好的起步吧。&lt;/p&gt;
@@ -116,4 +108,15 @@
 &lt;p&gt;而现在呢，我当然心疼当时的那个我。但我现在完全觉得别人的婚姻不幸，不能影响我的情绪和心理，我也完全明白我不能改变他们，也不能帮他们去做选择，那么我凭什么要因此而觉得痛苦呢，拿别人的选择或者不幸来折磨自己，这真的是非常愚蠢的行为。&lt;/p&gt;
 &lt;p&gt;我现在可能看事情太过于冷漠或者理性了，但这个可能也是对的，也是自己生活过得好的前提。我不是没有感性的事情，不是没有情感共鸣的事情，看电影看到有共鸣的情节的时候，也会泪盈满眶，但那是一种幸福的眼泪，一种感同身受的理解，原来世界上也存在与我在某个时段，某个阶段同样的情感，价值观，认知等等。&lt;/p&gt;
 &lt;p&gt;人不同，世界才多姿多彩，但人偶尔还是需要某些共鸣，某些认同。&lt;/p&gt;
-</description><author>jerfo0@vip.qq.com (jerfo0)</author><guid isPermaLink="true">/archives/zi-ai-shi-ying-yu-zi-you/</guid><pubDate>Mon, 21 Dec 2026 20:05:00 +0800</pubDate></item></channel></rss>
+</description><author>jerfo0@vip.qq.com (jerfo0)</author><guid isPermaLink="true">/archives/zi-ai-shi-ying-yu-zi-you/</guid><pubDate>Mon, 21 Dec 2026 20:05:00 +0800</pubDate></item><item><title>再见了，小煤球</title><link>/archives/zai-jian-le-xiao-mei-qiu/</link><description>&lt;p&gt;再见了，小煤球。&lt;/p&gt;
+&lt;p&gt;现在老家很少有人养猫了。小时候有很多人养猫，主要还是为了防止老鼠。农村的猫跟城市的猫不同，非常独立，非常高冷，好像就是一种互利共生的关系：主人给它提供一个栖息地，它负责吓唬或者抓老鼠，没有当下城市里养猫当宠物的感情。&lt;/p&gt;
+&lt;p&gt;但随着农村迁移到县城，便很少有人养猫了。现在又有陆续有老人开始回村，仍然没有人养猫，但是在屋子周围偶尔可以看到流浪猫跑来跑去。这种应该差不多算是野猫了，很少会跟人打照面，见到人也疯狂地跑，就像是人看到野生动物一样。&lt;/p&gt;
+&lt;p&gt;这种野猫也不挑食了，逮到什么吃什么，有些人家也会在家里放一些碗，倒一些剩饭剩菜给它们。&lt;/p&gt;
+&lt;p&gt;我回来的这段时间，晚上经常能听到有小猫在叫，我出去查看了几次，原来是一只黑色的小猫，经常住在固定的一些地方，晚上会经常出来叫，现在白天也会偶尔出来。但今天发现它死去了。我昨天还拍到了它，准备把它抓回家养着，尝试了很久，但它就是钻进火灶里不愿意出来。&lt;/p&gt;
+&lt;p&gt;今天就发现它死去了，如果当时能把它抓到，或许是不会死去吧。应该是一只断了奶的猫，但就是出生的时机不太好。看着肚子是鼓鼓的，也不太像是饿着了。也许是吃了有毒的老鼠，也许是冻死了。&lt;/p&gt;
+&lt;p&gt;生命还是特别脆弱的，其实无时无刻都有生命离开这个世界，也有新生命诞生。虽然会有点伤感，但这也是一种自然的现象。&lt;/p&gt;
+&lt;p&gt;一个生命的消逝，是令人遗憾的。生命本来就是很美好的。其实我尝试抓了好几次，但它确实是很胆小，还有点像要咬我，对我嘶嘶叫。我也以为它是能挺过去的，因为毕竟不是时常在叫，它叫应该是在呼唤它的妈妈。我觉得它似乎是饱的，感觉没有什么问题，所以也没有强求去抓。&lt;/p&gt;
+&lt;p&gt;而且今天它躲着的那家人回来了，会有暖和的厨房，也会定时给它一些吃的，所以我就觉得它后面应该没有什么问题。当我发了类似的视频后，没多久就听说它死去了。&lt;/p&gt;
+&lt;p&gt;我其实内心也有点自责，或许是我强求去抓它，导致它应激。还有就是，如果我真的抓到了它，把它带到厨房里养起来，也许它也就不会过世了。&lt;/p&gt;
+&lt;p&gt;但都已经过去了，已发生的事情是没办法改变的。此文纪念一下小煤球。&lt;/p&gt;
+</description><author>jerfo0@vip.qq.com (jerfo0)</author><guid isPermaLink="true">/archives/zai-jian-le-xiao-mei-qiu/</guid><pubDate>Wed, 23 Dec 2026 21:06:00 +0800</pubDate></item></channel></rss>
